@@ -1,3 +1,9 @@
+---
+layout: default
+title: 安装说明
+permalink: /install.html
+---
+
 # 在 Android 手机上安装 KnowMe Beta
 
 本说明对应尚未公开发布的 `KnowMe-Android-Beta-1.0.apk`，适用于 Android 8.0 及以上设备。发布后，用手机即可下载安装，不需要连接电脑。

@@ -1,0 +1,9 @@
+title: 懂我挑战 KnowMe
+description: 趣味人格测试与默契挑战
+markdown: kramdown
+# 两项均需在发布确认后更新；尚未发布时不显示下载按钮。
+beta_published: false
+release_download_url: ""
+exclude:
+  - README.md
+  - RELEASE_NOTES.md

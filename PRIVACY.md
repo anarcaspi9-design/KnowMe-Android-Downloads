@@ -38,7 +38,7 @@ permalink: /privacy.html
 
 应用本身未声明互联网权限，也未发现向应用服务器上传答题信息的实现。您主动使用其他应用接收、发送或保存分享内容时，该应用可能通过网络传输所选内容；其处理方式由该应用的政策和您的选择决定。
 
-如未来通过 GitHub Pages 访问本产品网站，网站由 GitHub 提供托管。GitHub 说明其会为安全目的记录和保存网站访问者的 IP 地址，无论访问者是否登录。网站访问及 APK 下载涉及 GitHub 的服务，相关处理请参阅 [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)；这与 App 在本机处理答题数据是不同的行为。
+当您通过 GitHub Pages 访问本产品网站时，网站由 GitHub 提供托管。GitHub 说明其会为安全目的记录和保存网站访问者的 IP 地址，无论访问者是否登录。网站访问及 APK 下载涉及 GitHub 的服务，相关处理请参阅 [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)；这与 App 在本机处理答题数据是不同的行为。
 
 ## 二、设备权限
 
@@ -56,7 +56,7 @@ permalink: /privacy.html
 
 您可以停止使用相机或系统分享功能；通过系统设置清除应用数据，或卸载应用以删除应用内部记录；自行删除保存在系统相册的结果图片。清除数据或卸载前，请确认相关记录不再需要。
 
-如对本政策或信息处理有疑问，请联系 [1525515160@qq.com](mailto:1525515160@qq.com)。运营者应在发布前确认适用法规及平台要求，并及时更新真实的政策信息。
+如对本政策或信息处理有疑问，请联系 [1525515160@qq.com](mailto:1525515160@qq.com)。
 
 ## 五、政策变更
 

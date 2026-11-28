@@ -6,11 +6,11 @@ permalink: /install.html
 
 # 在 Android 手机上安装 KnowMe Beta
 
-本说明对应尚未公开发布的 `KnowMe-Android-Beta-1.0.apk`，适用于 Android 8.0 及以上设备。发布后，用手机即可下载安装，不需要连接电脑。
+本说明对应 Beta 测试版 `KnowMe-Android-Beta-1.0.apk`，适用于 Android 8.0 及以上设备。用手机即可下载安装，不需要连接电脑。
 
 ## 下载并安装
 
-1. 用手机浏览器打开经确认的官方 GitHub 下载仓库，进入 **Releases**，找到 `KnowMe Android Beta 1.0`。目前该下载入口尚未公开。
+1. 用手机浏览器打开 [KnowMe Android Beta 1.0 发布页](https://github.com/anarcaspi9-design/KnowMe-Android-Downloads/releases/tag/v1.0.0-beta.1)。
 2. 在发布页的 **Assets（附件）** 中点击 `KnowMe-Android-Beta-1.0.apk`，等待下载完成。不要选择 GitHub 自动生成的 Source code 压缩包。
 3. 打开浏览器的下载记录，或在手机「文件管理」的下载目录中找到 APK，点击它。
 4. 如果系统提示不允许该来源安装，请阅读提示；确认信任下载来源后，根据系统引导，允许**刚才打开安装包的浏览器或文件管理器**安装应用，然后返回并点击安装。

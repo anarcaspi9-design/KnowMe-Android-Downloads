@@ -2,14 +2,18 @@
 "use strict";
 const fs = require("node:fs");
 const path = require("node:path");
+const crypto = require("node:crypto");
 const root = path.resolve(__dirname, "..");
 const output = path.join(root, "docs");
 const config = JSON.parse(fs.readFileSync(path.join(root, "site.config.json"), "utf8"));
 const expected = fs.readFileSync(path.join(root, "SHA256SUMS.txt"), "utf8").trim().split(/\s+/)[0];
 if (!/^[a-f0-9]{64}$/i.test(config.sha256) || config.sha256.toLowerCase() !== expected.toLowerCase()) throw new Error("Checksum configuration mismatch");
 if (config.betaPublished) {
-  const url = new URL(config.downloadUrl);
-  if (url.protocol !== "https:" || url.hostname !== "github.com" || !url.pathname.includes("/releases/download/") || !url.pathname.endsWith("/" + config.apkName)) throw new Error("A real GitHub Release APK URL is required before enabling downloads");
+  if (config.downloadUrl !== "downloads/" + config.apkName || path.basename(config.apkName) !== config.apkName) throw new Error("Download URL must reference the exact local APK");
+  const apkFile = path.join(output, "downloads", config.apkName);
+  const apkBytes = fs.readFileSync(apkFile);
+  const actualHash = crypto.createHash("sha256").update(apkBytes).digest("hex");
+  if (apkBytes.length !== config.apkBytes || actualHash !== config.sha256.toLowerCase()) throw new Error("Published APK size or SHA-256 mismatch");
   if (fs.readFileSync(path.join(root, "PRIVACY.md"), "utf8").includes("[待填写：")) throw new Error("Complete the privacy policy before enabling the release");
 } else if (config.downloadUrl !== "") throw new Error("Keep downloadUrl empty until the release is confirmed");
 fs.mkdirSync(output, { recursive: true });
@@ -93,7 +97,7 @@ function downloadPage() {
   const apk = esc(config.downloadUrl);
   const size = (config.apkBytes / 1048576).toFixed(2) + ' MiB';
   const action = config.betaPublished
-    ? `<a class="download-action" href="${apk}">立即下载 APK</a><div class="download-meta">Beta 1.0 · Android 8.0+ · ${size}</div><a class="release-link" href="https://github.com/anarcaspi9-design/KnowMe-Android-Downloads/releases/tag/v1.0.0-beta.1">下载遇到问题？查看 GitHub Release</a>`
+    ? `<a class="download-action" href="${apk}" download="${esc(config.apkName)}">立即下载 Android APK</a><div class="download-meta">Beta 1.0 · Android 8.0+ · ${size}<br>适用于符合系统要求的 Android 手机。</div><a class="release-link" href="https://github.com/anarcaspi9-design/KnowMe-Android-Downloads/releases/tag/v1.0.0-beta.1">GitHub Release 备用下载</a>`
     : '<p>Beta 版本即将开放下载</p>';
   return `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>下载懂我挑战 · KnowMe</title><meta name="description" content="下载懂我挑战 Android Beta，体验人格测试与朋友、情侣、闺蜜默契挑战。"><link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/download.css"></head><body>
   <main class="store"><header class="store-nav"><a href="index.html" aria-label="返回官网首页" class="icon-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></a><span>懂我挑战</span><button class="icon-button" id="share" type="button" aria-label="分享下载页面"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.3 10.8 7.4-4.5M8.3 13.2l7.4 4.5"/></svg></button></header>

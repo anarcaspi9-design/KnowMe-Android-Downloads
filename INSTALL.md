@@ -10,8 +10,8 @@ permalink: /install.html
 
 ## 下载并安装
 
-1. 用手机浏览器打开 [KnowMe Android Beta 1.0 发布页](https://github.com/anarcaspi9-design/KnowMe-Android-Downloads/releases/tag/v1.0.0-beta.1)。
-2. 在发布页的 **Assets（附件）** 中点击 `KnowMe-Android-Beta-1.0.apk`，等待下载完成。不要选择 GitHub 自动生成的 Source code 压缩包。
+1. 用手机浏览器打开 [懂我挑战下载页](https://anarcaspi9-design.github.io/KnowMe-Android-Downloads/download.html)。
+2. 点击 **立即下载 Android APK**，等待下载完成。若下载失败，可尝试页面提供的 GitHub Release 备用入口。
 3. 打开浏览器的下载记录，或在手机「文件管理」的下载目录中找到 APK，点击它。
 4. 如果系统提示不允许该来源安装，请阅读提示；确认信任下载来源后，根据系统引导，允许**刚才打开安装包的浏览器或文件管理器**安装应用，然后返回并点击安装。
 5. 如果手机显示风险提示，请认真阅读并自行决定是否继续；受设备或系统限制的安装可能无法完成。安装完成后打开「懂我挑战」。

@@ -18,7 +18,7 @@
 
 - 系统要求：Android 8.0（API 26）及以上。
 - 当前版本：1.0.0（versionCode 1），包名 `com.knowme.app`。
-- [打开官方网站](https://anarcaspi9-design.github.io/KnowMe-Android-Downloads/) · [下载 APK](https://github.com/anarcaspi9-design/KnowMe-Android-Downloads/releases/download/v1.0.0-beta.1/KnowMe-Android-Beta-1.0.apk) · [Beta 发布页](https://github.com/anarcaspi9-design/KnowMe-Android-Downloads/releases/tag/v1.0.0-beta.1)
+- [打开官方网站](https://anarcaspi9-design.github.io/KnowMe-Android-Downloads/) · [下载 APK](https://anarcaspi9-design.github.io/KnowMe-Android-Downloads/downloads/KnowMe-Android-Beta-1.0.apk) · [Beta 发布页](https://github.com/anarcaspi9-design/KnowMe-Android-Downloads/releases/tag/v1.0.0-beta.1)
 - [手机安装说明](INSTALL.md) · [更新日志](CHANGELOG.md) · [隐私政策](PRIVACY.md) · [文件校验值](SHA256SUMS.txt)
 
 无需注册或登录，不接入支付或自建服务器。挑战码包含可还原的答题信息，不是加密或身份认证，请只分享给信任的人。扫码和系统分享需要相应的设备功能或权限。

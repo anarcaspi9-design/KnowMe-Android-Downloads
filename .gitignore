@@ -2,6 +2,7 @@ _site/
 .jekyll-cache/
 .sass-cache/
 *.apk
+!/docs/downloads/KnowMe-Android-Beta-1.0.apk
 *.jks
 *.keystore
 *.p12

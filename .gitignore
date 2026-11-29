@@ -3,6 +3,7 @@ _site/
 .sass-cache/
 *.apk
 !/docs/downloads/KnowMe-Android-Beta-1.0.apk
+!/docs/downloads/KnowMe-Android-Beta-1.0.0-beta.2.apk
 *.jks
 *.keystore
 *.p12

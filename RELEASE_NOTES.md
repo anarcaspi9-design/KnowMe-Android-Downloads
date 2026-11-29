@@ -1,12 +1,14 @@
-# KnowMe Android Beta 1.0
+# KnowMe Android 1.0.0-beta.2
 
-**状态：Beta 预发布。** 标签：`v1.0.0-beta.1`。
+**状态：Beta 预发布。** 标签：`v1.0.0-beta.2`。
+
+本次更新桌面应用图标、「我的」页面横幅及九类测试历史记录缩略图。
 
 体验 9 套人格测试，以及朋友、情侣和闺蜜三种默契挑战。支持本地历史、邀请二维码、挑战 ID 匹配、结果回传和逐题对比。
 
-- 安装文件：`KnowMe-Android-Beta-1.0.apk`
-- 应用版本：1.0.0，versionCode 1；Android 8.0 及以上
-- APK SHA-256：`9495842353EB79914B54EF76432CEB5AC1F7FB22801FD2394D401CBB8D3EFD18`
+- 安装文件：`KnowMe-Android-Beta-1.0.0-beta.2.apk`
+- 应用版本：1.0.0-beta.2，versionCode 2；Android 8.0 及以上
+- APK SHA-256：`9302BEAC637D616B94171866E8AC6333A9118265B51F9EE06D6CE2DA81BEEF39`
 - 签名：KnowMe Local Test 本地测试证书，备份私钥可恢复性尚未验证。
 - 挑战流程已做模拟器检查，两台真实手机之间的完整流程未验证。
 - 不同签名的旧版本无法直接覆盖安装；卸载可能丢失本机历史。

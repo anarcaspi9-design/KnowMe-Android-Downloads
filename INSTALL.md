@@ -6,7 +6,7 @@ permalink: /install.html
 
 # 在 Android 手机上安装 KnowMe Beta
 
-本说明对应 Beta 测试版 `KnowMe-Android-Beta-1.0.apk`，适用于 Android 8.0 及以上设备。用手机即可下载安装，不需要连接电脑。
+本说明对应 Beta 测试版 `KnowMe-Android-Beta-1.0.0-beta.2.apk`，适用于 Android 8.0 及以上设备。用手机即可下载安装，不需要连接电脑。
 
 ## 下载并安装
 
@@ -30,7 +30,7 @@ permalink: /install.html
 APK 的 SHA-256 应为：
 
 ```text
-9495842353EB79914B54EF76432CEB5AC1F7FB22801FD2394D401CBB8D3EFD18
+9302BEAC637D616B94171866E8AC6333A9118265B51F9EE06D6CE2DA81BEEF39
 ```
 
-如使用电脑核验，可在 Windows PowerShell 运行 `Get-FileHash .\KnowMe-Android-Beta-1.0.apk -Algorithm SHA256`。校验值只能帮助发现文件变化，请同时确认下载来源可信。
+如使用电脑核验，可在 Windows PowerShell 运行 `Get-FileHash .\KnowMe-Android-Beta-1.0.0-beta.2.apk -Algorithm SHA256`。校验值只能帮助发现文件变化，请同时确认下载来源可信。

@@ -10,3 +10,7 @@
 /* Let information pages use the available viewport width. */
 .inner-page .page-wrap > .wrap{width:calc(100% - clamp(30px, 4vw, 88px))}
 .inner-page .page-wrap .prose{max-width:none;width:100%;overflow-wrap:anywhere}
+
+/* Keep the download link consistent with the rest of the navigation. */
+.topbar .nav .nav-download{background:transparent;color:#645d83;padding:0;border-radius:0}
+.topbar .nav .nav-download:hover,.topbar .nav .nav-download[aria-current=page]{background:transparent;color:#7466c4}

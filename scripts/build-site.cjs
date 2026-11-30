@@ -86,7 +86,7 @@ const privacy = '<section class="page-wrap"><div class="wrap"><header class="pag
 const changelog = '<section class="page-wrap"><div class="wrap"><header class="page-header"><span class="eyebrow"><i></i> WHAT\'S NEW</span><h1 class="page-title">每一次小小的更新</h1><p class="subtext">在这里记录 Beta 版本的功能和已知限制。</p></header><article class="panel prose">' + markdown("CHANGELOG.md") + '</article></div></section>';
 const contact = '<section class="page-wrap"><div class="wrap"><header class="page-header"><span class="eyebrow"><i></i> SAY HELLO</span><h1 class="page-title">有什么想说的？<br>欢迎来信。</h1><p class="subtext">不论是使用问题、反馈，还是一个新的点子，都可以告诉我。</p></header><div class="panel"><h2>联系个人开发者</h2><p>如果遇到问题，可以简单说明手机型号、Android 版本和操作步骤。请不要在邮件中发送密码、签名密钥或其他敏感信息。</p><div class="email-card"><span>公开联系邮箱</span><h2><a href="mailto:1525515160@qq.com">1525515160@qq.com</a></h2><p>点击邮箱将尝试打开你设备上的邮件应用。</p></div></div></div></section>';
 const pages = [
- ["index.html","你真的了解自己吗？","懂我挑战：用趣味人格测试和朋友、情侣、闺蜜挑战，发现不一样的自己。",home],
+ ["index.html","你真的了解自己吗？","懂我挑战：用趣味人格测试和朋友、情侣、闺蜜挑战，发现不一样的自己。",require("./home-content.cjs")()],
  ["download.html","下载 Android Beta","查看懂我挑战 Android Beta 的版本、安装条件与下载状态。",download],
  ["install.html","安装说明","为 Android 手机准备的懂我挑战 APK 安装步骤和常见系统提示说明。",install],
  ["privacy.html","隐私政策","了解懂我挑战的本地存储、二维码、分享与隐私处理方式。",privacy],
@@ -109,7 +109,11 @@ function downloadPage() {
   <footer class="page-footer"><span>懂我挑战 · 个人开发者</span><div><a href="privacy.html">隐私政策</a><a href="mailto:1525515160@qq.com">联系开发者</a></div></footer></div></main><div class="download-dock"><div class="dock-inner">${action}</div></div><script src="assets/download.js" defer></script></body></html>`;
 }
 for (const [file,title,description,content] of pages) {
-  const html = file === "download.html" ? downloadPage() : layout(file,title,description,content);
+  let html = file === "download.html" ? downloadPage() : layout(file,title,description,content);
+  html = html.replace('<body>', `<body class="${file === 'index.html' ? 'home-page' : file === 'download.html' ? 'download-page' : 'inner-page'}">`)
+    .replace('</head>', '<link rel="stylesheet" href="assets/revamp.css"></head>')
+    .replace('</body>', '<script src="assets/site.js" defer></script></body>');
+  if (file !== "download.html") html = html.replace('<nav class="nav"', '<button class="mobile-menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单"><span></span><span></span><span></span></button><nav id="site-nav" class="nav"');
   if (html.includes("{{") || html.includes("{%")) throw new Error("Unrendered template syntax in " + file);
   fs.writeFileSync(path.join(output,file),html,"utf8");
   console.log("BUILT " + file);
